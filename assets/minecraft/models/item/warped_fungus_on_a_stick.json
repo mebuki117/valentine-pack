@@ -6,11 +6,8 @@
 
   "overrides": [
     {"predicate": {"custom_model_data":1}, "model": "minecraft:item/chocolate"},
-    {"predicate": {"custom_model_data":2}, "model": "minecraft:item/present1"},
-    {"predicate": {"custom_model_data":3}, "model": "minecraft:item/present4"},
-    {"predicate": {"custom_model_data":4}, "model": "minecraft:item/bamboo_inv"},
-    {"predicate": {"custom_model_data":5}, "model": "minecraft:item/feather"},
-    {"predicate": {"custom_model_data":6}, "model": "minecraft:item/feather"},
-    {"predicate": {"custom_model_data":7}, "model": "minecraft:item/rabbit_foot"}
+    {"predicate": {"custom_model_data":11}, "model": "minecraft:item/present1"},
+    {"predicate": {"custom_model_data":13}, "model": "minecraft:item/present3"},
+    {"predicate": {"custom_model_data":14}, "model": "minecraft:item/present4"}
   ]
 }
